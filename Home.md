@@ -139,18 +139,18 @@ Here are the available **Makefile targets**:
    2.2 Get sources repo  
    2.3 Makefile Commands
 
-3. [Working with Pointers](docs/3-working-with-pointers.md)  
+3. [Working with Pointers](https://github.com/sr9000/go-ptr-tools/wiki/3.-Working-with-Pointers)  
    3.1 Creating Pointers from Values  
    3.2 Safe Pointer Creation with `ptr` Helpers  
    3.3 Pointer Coalescing and Fallbacks
 
-4. [Always-Present References](docs/4-always-present-references.md)  
+4. [Always-Present References](https://github.com/sr9000/go-ptr-tools/wiki/4.-Always%E2%80%90Present-References)  
    4.1 Ref Constructors  
    4.2 Accessing Data in Ref  
    4.3 Working with Ref in APIs  
    4.4 Interoperability with Pointers
 
-5. [Pointers as Optional Values](docs/5-pointers-as-optional-values.md)  
+5. [Pointers as Optional Values](https://github.com/sr9000/go-ptr-tools/wiki/5.-Pointers-as-Optional-Values)  
    5.1 Create Optional from Variable  
    5.2 Create Optional from Literal  
    5.3 Represent Absence  
@@ -160,13 +160,13 @@ Here are the available **Makefile targets**:
    5.7 Fallback with Literal (Non-Nil Guarantee)  
    5.8 Rest Utilities
 
-6. [Functional Style: Monadic Optional Handling](docs/6-functional-style-monadic-optional-handling.md)  
+6. [Functional Style: Monadic Optional Handling](https://github.com/sr9000/go-ptr-tools/wiki/6.-Functional-Style:-Monadic-Optional-Handling)  
    6.1 What is a Monad?  
    6.2 `Apply` Functions  
    6.3 `Monad` Wrappers  
    6.4 Naming Convention for Operation Signatures
 
-7. [Common Antipatterns & Pitfalls](docs/7-common-antipatterns-and-pitfalls.md)  
+7. [Common Antipatterns & Pitfalls](https://github.com/sr9000/go-ptr-tools/wiki/7.-Common-Antipatterns-&-Pitfalls)  
    7.1 Using `bool` to represent optionality  
    7.2 Omitting nil checks when dereferencing `*T`  
    7.3 Declaring `Ref[T]` as a struct field  
@@ -178,13 +178,13 @@ Here are the available **Makefile targets**:
    7.9 Assuming `Ref[T]` is safe for concurrent access  
    7.10 Marshaling `Ref[T]
 
-8. [Value-Based Optional Type](docs/8-value-based-optional-type.md)  
+8. [Value-Based Optional Type](https://github.com/sr9000/go-ptr-tools/wiki/8.-Value%E2%80%90Based-Optional-Type)  
    8.1 Reasoning about `Opt[T]`  
    8.2 Working with `Opt[T]`  
    8.3 Monad Support  
    8.4 When `Opt[T]` Adds Real Value  
    8.5 Recommendations
 
-9. [*Extra: *T vs PT](docs/extra-t-vs-pt.md): Explains the difference between using `*T` directly and using `PT *T`in
+9. [*Extra: *T vs PT](https://github.com/sr9000/go-ptr-tools/wiki/Ptr%E2%80%90Tools:-%60*T%60-vs-%60PT-*T%60-meaning-and-difference): Explains the difference between using `*T` directly and using `PT *T`in
    generics, highlighting the flexibility and strictness of each approach. Explains why library uses `*T` approach (
    spoiler — it's less restrictive).
