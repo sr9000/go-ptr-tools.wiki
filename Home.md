@@ -134,7 +134,7 @@ Here are the available **Makefile targets**:
    1.1 Motivation  
    1.2 Core Concepts: Pointer, Ref, Opt
 
-2. [Getting Started](docs/2-getting-started.md)  
+2. [Getting Started](https://github.com/sr9000/go-ptr-tools/wiki/2.-Getting-Started)  
    2.1 Installation  
    2.2 Get sources repo  
    2.3 Makefile Commands
