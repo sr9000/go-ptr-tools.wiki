@@ -130,7 +130,7 @@ Here are the available **Makefile targets**:
 
 ## Documentation
 
-1. [Introduction](docs/1-introduction.md)  
+1. [Introduction](https://github.com/sr9000/go-ptr-tools/wiki/1.-Introduction)  
    1.1 Motivation  
    1.2 Core Concepts: Pointer, Ref, Opt
 
