@@ -59,11 +59,11 @@
 				
 				<option value="file1">github.com/sr9000/go-ptr-tools/opt/constructors.go (8.3%)</option>
 				
-				<option value="file2">github.com/sr9000/go-ptr-tools/opt/opt.go (33.3%)</option>
+				<option value="file2">github.com/sr9000/go-ptr-tools/opt/opt.go (15.4%)</option>
 				
 				<option value="file3">github.com/sr9000/go-ptr-tools/ptr/coalesce.go (100.0%)</option>
 				
-				<option value="file4">github.com/sr9000/go-ptr-tools/ptr/ptr.go (9.1%)</option>
+				<option value="file4">github.com/sr9000/go-ptr-tools/ptr/ptr.go (5.9%)</option>
 				
 				<option value="file5">github.com/sr9000/go-ptr-tools/ref/constructors.go (100.0%)</option>
 				
@@ -188,6 +188,26 @@ func (o Opt[T]) Ptr() *T <span class="cov0" title="0">{
 
         <span class="cov0" title="0">return &amp;o.val</span>
 }
+
+// Or returns the value if it is present, otherwise it returns the provided fallback value.
+func (o Opt[T]) Or(fallback T) T <span class="cov0" title="0">{
+        if o.ok </span><span class="cov0" title="0">{
+                return o.val
+        }</span>
+
+        <span class="cov0" title="0">return fallback</span>
+}
+
+// OrZero returns the value if it is present, otherwise it returns the zero value of T.
+func (o Opt[T]) OrZero() T <span class="cov0" title="0">{
+        if o.ok </span><span class="cov0" title="0">{
+                return o.val
+        }</span>
+
+        <span class="cov0" title="0">var zero T
+
+        return zero</span>
+}
 </pre>
 		
 		<pre class="file" id="file3" style="display: none">package ptr
@@ -259,6 +279,23 @@ func FromZero[T comparable](v T) *T <span class="cov0" title="0">{
 
         <span class="cov0" title="0">return nil</span>
 }
+
+// OrVal returns the value pointed to by ptr if it is not nil, otherwise it returns the provided value.
+func OrVal[T any](value T, ptrs ...*T) T <span class="cov0" title="0">{
+        for _, p := range ptrs </span><span class="cov0" title="0">{
+                if p != nil </span><span class="cov0" title="0">{
+                        return *p
+                }</span>
+        }
+
+        <span class="cov0" title="0">return value</span>
+}
+
+// OrZero returns the value pointed to by ptr if it is not nil, otherwise it returns the zero value of T.
+func OrZero[T any](ptrs ...*T) T <span class="cov0" title="0">{
+        var zero T
+        return OrVal(zero, ptrs...)
+}</span>
 </pre>
 		
 		<pre class="file" id="file5" style="display: none">package ref
